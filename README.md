@@ -20,5 +20,5 @@ Aplikasi web interaktif berbasis **Python** dan **Streamlit** yang memudahkan ti
 
 1. **Clone repository ini:**
    ```bash
-   git clone [https://github.com/Surya-MSMP/borderless-meeting-planner.git](https://github.com/Surya-MSMP/borderless-meeting-planner.git)
+   git clone https://github.com/Surya-MSMP/borderless-meeting-planner.git
    cd borderless-meeting-planner
